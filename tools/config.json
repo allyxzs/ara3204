@@ -1,0 +1,33 @@
+{
+ "n": 3204,
+ "name": "Carpentry Quote Builder",
+ "function": "builds an honest carpentry quote from materials, bench time and margin",
+ "palette": "#d97706",
+ "layout": "dial",
+ "port": 32040,
+ "defaults": [
+  152.0,
+  1.5,
+  35.0,
+  30.0
+ ],
+ "result": [
+  265.85,
+  52.5,
+  204.5,
+  132.93
+ ],
+ "inputs": [
+  "Material cost",
+  "Bench hours",
+  "Hourly rate",
+  "Margin (%)"
+ ],
+ "outputs": [
+  "Quote total",
+  "Labour",
+  "Subtotal before margin",
+  "50% deposit"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M10 70 L110 30 L110 55 L20 90 Z\" fill=\"#d97706\" opacity=\".85\"/><circle cx=\"28\" cy=\"78\" r=\"9\" fill=\"#0b0f14\"/></svg>"
+}
